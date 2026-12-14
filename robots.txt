@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rivals-roulette.onrender.com/sitemap.xml
